@@ -19,7 +19,7 @@ import xml.etree.ElementTree as ET
 from pypdf import PdfReader
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-DATA_DIRS = ["Context - Core", "Context - Additional"]
+DATA_DIRS = ["Context - Core", "Context - Additional", "Context - Slack"]
 OFFICE = {".docx", ".xlsx", ".pptx"}
 TEXT = {".md", ".txt", ".csv"}
 
