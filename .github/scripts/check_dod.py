@@ -24,10 +24,14 @@ OFFICE = {".docx", ".xlsx", ".pptx"}
 TEXT = {".md", ".txt", ".csv"}
 
 # Item 2: wording that tells the reader the data is not real.
+# デモ / demo and ダミー / dummy on their own are everyday words in the team's
+# Slack (sprint review demos, placeholder numbers), so only "made for a demo"
+# phrasing is flagged.
 GIVEAWAYS = [
-    r"デモ(?!グラフ)", r"想定値", r"想定インタビュー", r"架空", r"ダミー",
+    r"デモ用の?(データ|資料)", r"想定値", r"想定インタビュー", r"架空",
     r"フィクション", r"研修用", r"教材", r"コンテキストエンジニアリング", r"サンプルデータ",
-    r"\bdemo\b", r"\bdummy\b", r"\bfictional\b", r"\bfictitious\b",
+    r"\b(for|made for) (a|the) demo\b", r"\bdemo (data|dataset)\b",
+    r"\bfictional\b", r"\bfictitious\b",
     r"context engineering", r"lorem ipsum", r"sample data",
 ]
 
